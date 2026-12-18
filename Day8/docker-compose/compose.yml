@@ -1,0 +1,8 @@
+services:
+ studentapp:
+   image: ubuntu:24.04
+   command: sleep infinity
+   volumes:
+     - studentdata:/data
+volumes:
+ studentdata:
