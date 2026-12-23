@@ -1,0 +1,24 @@
+k8s cluster : group of machines called nodes, working together to run containerized applications
+
+Control nodes
+Worker nodes
+
+pod : smallest deployment unit
+
+A pod is the k8s unit that holds and runs one or more closely related containers
+
+
+Master/minion
+
+Control Plane Components
+API server -- entry pt of k8s management requests
+etcd -- distributed key-value store
+Scheduler
+Controller Manager
+
+Worker nodes
+kubelet -- an agent running on each node 
+kube-proxy
+container runtime
+
+kubectl sends a request

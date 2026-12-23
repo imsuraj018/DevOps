@@ -1,0 +1,20 @@
+- name: Ansible Handler Example
+  hosts: localhost
+  become: yes
+  tasks:
+    - name: Install Apache
+      ansible.builtin.apt:
+        name: apache2
+        state: present
+        update_cache: yes
+
+    - name: Create Apache homepage
+      ansible.builtin.copy:
+        content: "Welcome to Handler Demo"
+        dest: /var/www/html/index.html
+      notify: Restart Apache
+  handlers:
+    - name: Restart Apache
+      ansible.builtin.service:
+        name: apache2
+        state: restarted

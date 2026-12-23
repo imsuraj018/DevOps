@@ -1,0 +1,27 @@
+- name: Handlers and Conditions
+  hosts: localhost
+  become: yes
+  vars:
+    install_apache: false
+  
+  tasks: 
+    - name: Install Apache
+      apt: 
+        name: apache2
+        state: present
+      when: install_apache 
+
+    - name: Update Homepage
+      copy:
+        content: "Ancible Handlers and Conditions demo"
+        dest: /var/www/html/index.html
+      when: install_apache
+      notify: Restart Apache
+  
+  handlers:
+    - name: Restart Apache
+      service: 
+        name: apache2
+        state: restarted
+      
+      

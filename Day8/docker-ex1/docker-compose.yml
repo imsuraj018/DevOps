@@ -1,0 +1,10 @@
+services:
+  ubuntu_app:
+    image: ubuntu:latest
+    container_name: ubuntu_vol_demo
+    command: sleep infinity
+    volumes:
+      - mydata:/data
+
+volumes:
+  mydata:

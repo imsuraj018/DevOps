@@ -1,0 +1,10 @@
+- name: Multiple Conditions Example
+  hosts: localhost
+  vars:
+    age: 25
+    country: India
+  tasks:
+    - name: Check Eligibility for Voting
+      ansible.builtin.debug:
+        msg: "You are eligible to vote."
+      when: age >= 18 and country == "India"

@@ -1,0 +1,8 @@
+- name: Create a file using Ansible
+  hosts: localhost
+  tasks:
+    - name: Create ansis.txt file
+      ansible.builtin.copy:
+        dest: /tmp/ansis.txt
+        content: "This is a sample file created using Ansible."
+        mode: '0644'

@@ -1,0 +1,7 @@
+ 
+- name: First ansible playbook
+  hosts: local
+  tasks:
+  - name: Display Welcome message
+    ansible.builtin.debug:
+       msg:"Welcome to ansible training"
