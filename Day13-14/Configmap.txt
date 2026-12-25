@@ -1,0 +1,3 @@
+It stores configurations info that app can read 
+
+It stores non-sensitive data
