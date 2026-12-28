@@ -1,0 +1,14 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: Python-class-pod
+  labels:
+    app: python-class
+spec:
+  nodeSelector:
+    department: computer-science
+containers:
+  - name: python-container
+    image: nginx:latest
+    ports:
+      - containerPort: 80
