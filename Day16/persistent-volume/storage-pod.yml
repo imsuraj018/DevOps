@@ -1,0 +1,21 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: storage-pod
+  namespace: college
+spec:
+  containers:
+    - name: storage-container
+      image: busybox:1. 36
+
+      command:
+        - sh
+        - -c 
+        - "sleep 3600"
+      volumeMounts:
+        - name: student-storage
+          mountPath: "/mnt/student"
+  volumes:
+    - name: student-storage
+      persistentVolumeClaim:
+        claimName: college-pvc
