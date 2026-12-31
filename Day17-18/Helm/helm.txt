@@ -1,0 +1,11 @@
+a package manager for k8n
+it allows us to package kubernetes resources together, install them, manage them
+
+those packages are called helm charts
+
+helm helps to prepare one reusable package containing the instructions for setting up the deployment process
+
+Helm Chart: A collection of files describing kubernetes resources.
+Helm Release: after installation of helm, it creates Release
+Helm Repository: A location where packaged Helm charts can be stored and shared
+7 
